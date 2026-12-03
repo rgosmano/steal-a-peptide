@@ -377,3 +377,7 @@ and bunting. "🏠 Home" (or Lirien in the bay) rides you back.
   `tools/blender/hub_kit.py` → `art/HubKit.glb` → `ServerStorage.Art.Hub` (86744206447658) and
   `art/MarketStallKit.glb` → `ServerStorage.Art.MarketStall` (137530007113813). Hub collision boxes are
   exported unrotated as `Col<N>r<degrees>_Box`.
+
+## Assets
+
+Blender sources, GLB exports and rendered icons (rt/) are not included in this repository. Roblox asset IDs in the notes above refer to uploads on the author's account.
