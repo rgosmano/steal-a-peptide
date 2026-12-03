@@ -1,0 +1,11 @@
+# Added by code-review-graph
+.code-review-graph/
+
+# Generated from src/ (tools/build-place.ps1, Rojo, luau-lsp)
+build/
+sourcemap.json
+.luau-types/
+
+# Python / Blender leftovers
+__pycache__/
+*.blend1
